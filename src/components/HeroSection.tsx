@@ -60,7 +60,7 @@ const HeroSection = () => {
           </Button>
           
           <a 
-  href="https://drive.google.com/uc?export=download&id=1hAIgZvztpVtDUp3WVVQpxMCcD3p2M9wv" 
+  href="https://drive.google.com/file/d/1nbXtKUHRZDQPWlQ2LoOMv0dZnlP9g5zM/view?usp=drive_link" 
   target="_blank" 
   rel="noopener noreferrer"
 >
