@@ -104,11 +104,7 @@ const Footer = () => {
             © {currentYear} Kapil. All rights reserved.
           </p>
           
-          <div className="flex items-center text-muted-foreground text-sm">
-            <span>Built with</span>
-            <Heart className="h-4 w-4 mx-1 text-accent fill-current" />
-            <span>using React & Tailwind CSS</span>
-          </div>
+          
         </div>
 
       </div>

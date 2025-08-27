@@ -59,14 +59,21 @@ const HeroSection = () => {
             <ExternalLink className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
           </Button>
           
-          <Button 
-            variant="outline" 
-            size="lg"
-            className="bg-white/10 border-white/30 text-white backdrop-blur-sm hover:bg-white/20 hover:border-white/50"
-          >
-            <Download className="mr-2 h-5 w-5" />
-            Download Resume
-          </Button>
+          <a 
+  href="https://drive.google.com/uc?export=download&id=1hAIgZvztpVtDUp3WVVQpxMCcD3p2M9wv" 
+  target="_blank" 
+  rel="noopener noreferrer"
+>
+  <Button 
+    variant="outline" 
+    size="lg"
+    className="bg-white/10 border-white/30 text-white backdrop-blur-sm hover:bg-white/20 hover:border-white/50"
+  >
+    <Download className="mr-2 h-5 w-5" />
+    Download Resume
+  </Button>
+</a>
+
         </div>
 
         {/* Social Links */}
